@@ -64,7 +64,7 @@ Tested the deployed Step 02 MCP server from ChatGPT:
 4. **Delete note** — `delete_note` returned `deleted: true`. KV deletion visibility may be delayed because Workers KV is eventually consistent.
 5. **Create and retrieve** — `create_note` saved the `Stock Check` reminder, and `get_note` confirmed its contents.
 
-The screenshot `Chatgpt.PNG` is saved in this folder.
+The screenshot `chatgpt.png` is saved in this folder.
 
 ## Automated Tests
 
